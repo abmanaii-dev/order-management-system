@@ -1,3 +1,13 @@
+# Order Management System - Version 1.0
+# Processes customer orders, manages inventory,
+# classifies customers, and generates sales statistics.
+
+# Data structures:
+# Inventory: [product_name, stock_quantity, unit_price]
+# Order: [customer_name, product_name, quantity]
+# Report: [customer_name, product_name, quantity, cost, status]
+# Customer: [name, total_spent, accepted_orders, rejected_orders, status]
+
 inventory = [
     ["Tablet", 6, 250],
     ["Headphones", 4, 0],
